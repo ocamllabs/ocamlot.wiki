@@ -1,5 +1,3 @@
-# ocamlot: OCaml Online Testing
-
 This draft document is intended to describe the components of a minimal
 viable online testing and continuous integration system.
 
