@@ -27,11 +27,12 @@ Upon inspecting a request, ocamlot will determine which work queues to
 populate based on:
 
 * Architecture support levels
+* Compiler support levels
 * Package categorization
 * Package dependencies
 * Package centrality
 
-Generally, primary architectures will always be
+Generally, primary architectures and compilers will always be
 tested. Platform-standard packages will receive higher priority and
 increased scrutiny. Packages with non-OCaml dependencies will require
 broader tests. Foundational packages may be tested in an increased
