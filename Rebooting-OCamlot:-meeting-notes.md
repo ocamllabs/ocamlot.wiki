@@ -21,7 +21,7 @@ The log results are pushed to https://github.com/avsm/opam-bulk-logs (which are 
 
 #### Ocamlot
 
-David Sheet's prototype to tests things. Prototype available at https://github.com/ocamllabs/ocamlot These are not used today.
+David Sheets's prototype to tests things. Prototype available at https://github.com/ocamllabs/ocamlot These are not used today.
 
 Contains a lot of things:
 1. a set of regexp to analyse build logs and help triaging issues
